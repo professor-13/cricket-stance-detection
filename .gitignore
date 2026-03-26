@@ -1,0 +1,7 @@
+venv/
+__pycache__/
+*.pyc
+reports/
+temp.mp4
+processed.mp4
+.env

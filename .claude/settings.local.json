@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(find \"D:\\\\cricket_stance_detection_and_correction-main \\(1\\)\\\\cricket_stance_detection_and_correction-main\" -maxdepth 1 -type f)",
+      "Bash(ls -la \"D:\\\\cricket_stance_detection_and_correction-main \\(1\\)\\\\cricket_stance_detection_and_correction-main\")",
+      "Bash(find \"D:\\\\cricket_stance_detection_and_correction-main \\(1\\)\\\\cricket_stance_detection_and_correction-main\" -type d -maxdepth 2)",
+      "Bash(ls -la \"D:\\\\cricket_stance_detection_and_correction-main \\(1\\)\\\\cricket_stance_detection_and_correction-main/.claude\")",
+      "Bash(find \"D:\\\\cricket_stance_detection_and_correction-main \\(1\\)\\\\cricket_stance_detection_and_correction-main\" -type f -name \"*.py\" -o -name \"*.txt\" -o -name \"*.md\" -o -name \"*.yml\" -o -name \"*.yaml\" -o -name \"*.json\" -o -name \"Dockerfile\" -o -name \"requirements*\")",
+      "Bash(gh auth:*)"
+    ]
+  }
+}
